@@ -1,0 +1,40 @@
+{
+  "name": "consolidator-portable",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline desktop build of the existing Consolidator application",
+  "main": "main.cjs",
+  "scripts": {
+    "dist:win": "electron-builder --win portable"
+  },
+  "dependencies": {
+    "xlsx-js-style": "1.2.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "in.consolidator.desktop",
+    "productName": "Consolidator",
+    "asar": true,
+    "files": [
+      "index.html",
+      "main.cjs",
+      "package.json",
+      "node_modules/xlsx-js-style/**/*"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "artifactName": "Consolidator-Portable.exe",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    }
+  }
+}
