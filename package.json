@@ -18,12 +18,13 @@
     "appId": "in.consolidator.desktop",
     "productName": "Consolidator",
     "asar": true,
-    "files": [
-      "index.html",
-      "main.cjs",
-      "package.json",
-      "node_modules/xlsx-js-style/**/*"
-    ],
+   "files": [
+  "index.html",
+  "main.cjs",
+  "package.json",
+  "node_modules/xlsx-js-style/**/*",
+  "vendor/**/*"
+]
     "directories": {
       "output": "release"
     },
